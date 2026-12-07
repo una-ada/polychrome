@@ -1,7 +1,6 @@
 {
 	"format_version": "1.9.0",
 	"parent": "minecraft:block/block",
-	"ambientocclusion": false,
 	"texture_size": [32, 32],
 	"textures": {
 		"particle": "#side"
